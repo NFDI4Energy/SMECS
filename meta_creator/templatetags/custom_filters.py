@@ -313,9 +313,13 @@ def get_rows(value, metadata_dict):
 @register.filter
 def all_types_same(type_metadata, metadata_dict):
     """
-    Returns True if all type_metadata values for keys in metadata_dict are the same.
+    Returns True if all type_metadata values for keys in metadata_dict are the same.Only table-type fields
+     count, because the unique tab layout merges them into one shared table. Exclude tabs made only of simple
+    fields layout.
     """
     if not metadata_dict:
         return True
     collected_types = [type_metadata.get(key) for key in metadata_dict.keys()]
-    return all(t == collected_types[0] for t in collected_types)
+    first_type = collected_types[0]
+    is_table_type = first_type == "person_table" or isinstance(first_type, list)
+    return is_table_type and all(t == first_type for t in collected_types)

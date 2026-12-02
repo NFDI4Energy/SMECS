@@ -258,6 +258,14 @@ def index(request):
                     for property_name in CONNOSS_RECOMMENDED_PROPERTIES
                 })
 
+
+            # Level of each property for the curation settings popover
+            property_levels = {}
+            if schema_type == "connoss":
+                property_levels.update({p: "optional" for p in CONNOSS_OPTIONAL_PROPERTIES})
+                property_levels.update({p: "recommended" for p in CONNOSS_RECOMMENDED_PROPERTIES})
+                property_levels.update({p: "minimum" for p in CONNOSS_REQUIRED_PROPERTIES})
+
             # Validate the joined metadata against the JSON-LD Codemeta schema and
             # set a user-friendly validation message based on the result.
             if schema_type == "codemeta":
@@ -289,6 +297,7 @@ def index(request):
                 "connoss_optional_properties": CONNOSS_OPTIONAL_PROPERTIES,
                 "connoss_recommended_properties": CONNOSS_RECOMMENDED_PROPERTIES,
                 "connoss_field_markers": connoss_field_markers,
+                "property_levels": property_levels,
                 "my_json_str": my_json_str,
                 "from_showdata": True,
                 "validation_result": validation_result,
