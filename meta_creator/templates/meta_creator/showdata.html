@@ -10,83 +10,190 @@
     <button type="button" class="btn ms-auto" data-bs-dismiss="offcanvas" aria-label="Close"><i class="fa-solid fa-xmark" style="color: #ffffff;font-size: 1.2rem;"></i></button>
   </div>
   <div class="offcanvas-body">
-<div class="accordion accordion-flush" id="accordionFlushExample">
+<div class="accordion accordion-flush" id="hintsAccordion">
+  <!-- 1. Form Elements -->
   <div class="accordion-item">
     <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
-        Tagging Feature
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-form" aria-expanded="false" aria-controls="hint-form">
+        Form Elements
       </button>
     </h2>
-    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">
-        <h6>What is the use of tags?</h6>
-        <p>Tags allow you to add multiple values.</p>
-        <h6>How to create tags?</h6>
-        <p>Type a value and press Enter to create a tag.</p>
-        <h6>Which fields support tagging feature?</h6>
-        <p>This feature is available for Programming Language, URL, Funding, License, Email and Keywords fields.</p>
-        <h6>How to edit the tags?</h6>
-         <p>Click on a tag to load it into the input field, edit it, and press Enter to update the tag.</p> 
-      </div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-        Related Persons Table
-      </button>
-    </h2>
-    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body"> 
-            <h6>How to delete a row from the table?</h6>
-            <p>Select a row. The delete icon will appear, click and confirm to delete the row.</p>
-
-            <h6>How to merge two rows in the table?</h6>
-            <p>Select two rows with the same given and family name. The merge icon will appear, click and confirm to merge.</p>
-
-            <h6>How to add a new row to the table?</h6>
-            <p>Scroll to the end of the table, fill in the input fields, and press Enter or click the Add button to add a new row.</p>
-
-            <h6>How to assign roles?</h6>
-            <p>Click the Contributors, Authors, or Maintainer checkboxes to assign roles. The JSON will be updated accordingly.</p>
-
-            <h6>How to see the explanation of contributors, authors, and maintainers?</h6>
-            <p>Click the table header name (Contributors, Authors, or Maintainers) to check a detailed explanation.</p>
+    <div id="hint-form" class="accordion-collapse collapse" data-bs-parent="#hintsAccordion">
+      <div class="accordion-body hint-nested-body">
+        <div class="accordion accordion-flush hint-sub" id="hintFormSub">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-form-fields" aria-expanded="false" aria-controls="hint-form-fields">
+                Metadata Fields
+              </button>
+            </h2>
+            <div id="hint-form-fields" class="accordion-collapse collapse" data-bs-parent="#hintFormSub">
+              <div class="accordion-body">
+                <h6>What is curated in the form?</h6>
+                <p>The extracted metadata is reviewed, corrected and completed here before export.</p>
+                <h6>How is the form organised?</h6>
+                <p>The metadata is grouped into tabs. Hovering over a tab or the info icon of a field shows its description.</p>
+                <h6>What do the symbols next to the fields mean?</h6>
+                <p>* marks Mandatory, ◇ Recommended and + Optional properties.</p>
+                <h6>Why do some fields offer suggestions?</h6>
+                <p>Fields such as License, Programming Language and Development Status use controlled vocabularies, so values are selected from the list.</p>
+                <h6>How are multiple values entered?</h6>
+                <p>Each value is typed and confirmed with Enter, then shown as a tag. Selecting × removes a tag.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-form-settings" aria-expanded="false" aria-controls="hint-form-settings">
+                Curation Settings
+              </button>
+            </h2>
+            <div id="hint-form-settings" class="accordion-collapse collapse" data-bs-parent="#hintFormSub">
+              <div class="accordion-body">
+                <h6>What do the curation settings control?</h6>
+                <p>The gear icon next to the JSON toggle selects which metadata levels are shown: Minimum (*), Recommended (◇) and Optional (+). Minimum is always shown, as it is needed for valid metadata.</p>
+                <h6>Does hiding a level remove its metadata?</h6>
+                <p>No. Only the form display changes; the JSON viewer and the downloaded file still contain all values. Tabs with only hidden properties are greyed out but remain accessible.</p>
+                <h6>What does the "Active metadata levels" bar show?</h6>
+                <p>✓ marks shown levels and ✕ hidden levels. "All settings" opens the settings, and the arrow collapses the bar into a small chip.</p>
+                <h6>Is the selection remembered?</h6>
+                <p>Yes. The browser stores the selected levels and the collapsed state of the bar.</p>
+              </div>
+            </div>
+          </div>
         </div>
-    </div>
-  </div>
-  <div class="accordion-item">
-    <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-        Table Sorting
-      </button>
-    </h2>
-    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
-      <div class="accordion-body">
-            <h6>How can the Related Person table be sorted?</h6>
-            <p>The Related Person table can be sorted by Given Name and Family Name.</p>
-
-            <h6>What does this small triangle indicate?</h6>
-            <p>The triangle icon shows the sorting order: upward for ascending (A–Z, empty cells first) and downward for descending (Z–A).</p>
-            
-            <h6>How to know according to which column table is sorted?</h6>
-            <p>The highlighted column header shows which column is currently being used for sorting.</p>
-            
       </div>
     </div>
   </div>
+  <!-- 2. JSON Viewer -->
   <div class="accordion-item">
     <h2 class="accordion-header">
-      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-json" aria-expanded="false" aria-controls="hint-json">
         JSON Viewer
       </button>
     </h2>
-    <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+    <div id="hint-json" class="accordion-collapse collapse" data-bs-parent="#hintsAccordion">
+      <div class="accordion-body hint-nested-body">
+        <div class="accordion accordion-flush hint-sub" id="hintJsonSub">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-json-readonly" aria-expanded="false" aria-controls="hint-json-readonly">
+                Read Only
+              </button>
+            </h2>
+            <div id="hint-json-readonly" class="accordion-collapse collapse" data-bs-parent="#hintJsonSub">
+              <div class="accordion-body">
+                <h6>What is the JSON viewer?</h6>
+                <p>It shows the metadata in the format of the exported file.</p>
+                <h6>Is knowledge of JSON required?</h6>
+                <p>No, the viewer is for reference only.</p>
+                <h6>Can the JSON viewer be hidden?</h6>
+                <p>Yes, with the JSON toggle.</p>
+                <h6>Why is the JSON viewer read only?</h6>
+                <p>All changes are made in the form to keep the metadata consistent with the schema.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-json-live" aria-expanded="false" aria-controls="hint-json-live">
+                Live Preview
+              </button>
+            </h2>
+            <div id="hint-json-live" class="accordion-collapse collapse" data-bs-parent="#hintJsonSub">
+              <div class="accordion-body">
+                <h6>How is the JSON viewer related to the form?</h6>
+                <p>It shows the same metadata as the form.</p>
+                <h6>When is the JSON viewer updated?</h6>
+                <p>Immediately after each change in the form.</p>
+                <h6>How are changes indicated in the JSON viewer?</h6>
+                <p>The changed property is briefly highlighted and scrolled into view.</p>
+                <h6>How is the metadata exported?</h6>
+                <p>With the download or copy icon above the viewer, or the Download JSON button on the last tab. Mandatory properties must be completed first.</p>
+                <h6>Is the progress saved?</h6>
+                <p>No, the metadata should be downloaded before leaving the page.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 3. Related Persons -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-persons" aria-expanded="false" aria-controls="hint-persons">
+        Related Persons
+      </button>
+    </h2>
+    <div id="hint-persons" class="accordion-collapse collapse" data-bs-parent="#hintsAccordion">
+      <div class="accordion-body hint-nested-body">
+        <div class="accordion accordion-flush hint-sub" id="hintPersonsSub">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-persons-manage" aria-expanded="false" aria-controls="hint-persons-manage">
+                Managing Persons
+              </button>
+            </h2>
+            <div id="hint-persons-manage" class="accordion-collapse collapse" data-bs-parent="#hintPersonsSub">
+              <div class="accordion-body">
+                <h6>Which persons are listed in the table?</h6>
+                <p>All persons connected to the software, for proper attribution and citation.</p>
+                <h6>How is an entry edited?</h6>
+                <p>Selecting a cell allows direct editing.</p>
+                <h6>How is a new person added?</h6>
+                <p>With the Add button or Add person button at the end of the table.</p>
+                <h6>How is an entry deleted?</h6>
+                <p>Selecting a row shows the delete option.</p>
+                <h6>How are duplicate entries merged?</h6>
+                <p>Selecting two rows with the same given and family name shows the merge option.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-persons-sort" aria-expanded="false" aria-controls="hint-persons-sort">
+                Table Sorting
+              </button>
+            </h2>
+            <div id="hint-persons-sort" class="accordion-collapse collapse" data-bs-parent="#hintPersonsSub">
+              <div class="accordion-body">
+                <h6>Which columns can be sorted?</h6>
+                <p>Given Name and Family Name.</p>
+                <h6>How is the table sorted?</h6>
+                <p>By selecting the column header.</p>
+                <h6>What does the arrow indicate?</h6>
+                <p>Ascending or descending order.</p>
+                <h6>How is the active sorting column identified?</h6>
+                <p>The sorted column header is highlighted.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 4. Roles -->
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hint-roles" aria-expanded="false" aria-controls="hint-roles">
+        Roles
+      </button>
+    </h2>
+    <div id="hint-roles" class="accordion-collapse collapse" data-bs-parent="#hintsAccordion">
       <div class="accordion-body">
-        <h6>Why do we have a JSON viewer?</h6>
-        <p>The JSON viewer helps you to follow the changes which you made in the form.</p>
-        <h6>What is the use of the toggle button?</h6>
-        <p>The toggle button lets users choose whether they want to view the JSON viewer or hide it.</p>
+        <h6>What do roles describe?</h6>
+        <p>How each person contributed to the software.</p>
+        <h6>Which roles are available?</h6>
+        <p>Author and Contributor, and for CodeMeta also Maintainer.</p>
+        <h6>How is a role assigned?</h6>
+        <p>By ticking the matching checkbox in the table.</p>
+        <h6>Can a person hold several roles?</h6>
+        <p>Yes, any combination of roles can be assigned.</p>
+        <h6>What happens to roles when entries are merged?</h6>
+        <p>The merged entry keeps all roles of both entries.</p>
+        <h6>Where are the role definitions found?</h6>
+        <p>Selecting a role header shows its definition.</p>
       </div>
     </div>
   </div>
@@ -148,13 +255,42 @@
                                 <span class="fs-6">The property is <strong>"Optional"</strong> to be filled.</span>
                             </div>
                           
-                            <div class="col-2 toggle">
+                            <div class="col-2 toggle curation-toolbar">
                                 <label title="Press to ON/OFF the JSON viewer" class="toggle-switch">
                                 <input type="checkbox" id="toggleSwitch" checked>
                                 <span class="slider">JSON</span>
                                 </label>
 
-                            </div>
+                                {% if property_levels %}
+                                <!-- Curation settings gear -->
+                                <button type="button" id="curationSettingsBtn" class="curation-settings-btn"
+                                        title="Curation settings" aria-label="Curation settings"
+                                        aria-expanded="false" aria-controls="curationSettingsPopover">
+                                        <svg class="curation-gear-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/>
+                                        <circle cx="12" cy="12" r="3"/>
+                                    </svg>
+                                </button>
+
+                                <!-- Curation settings popover -->
+                                <div id="curationSettingsPopover" class="curation-settings-popover" role="dialog"
+                                     aria-label="Curation settings" hidden>
+                                    <fieldset>
+                                        <legend>Property visibility</legend>
+                                        <label class="is-locked" title="Mandatory properties are always shown">
+                                            <input type="checkbox" data-level="minimum" checked disabled> Minimum
+                                            <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                                        </label>
+                                        <label><input type="checkbox" data-level="recommended" checked> Recommended</label>
+                                        <label><input type="checkbox" data-level="optional" checked> Optional</label>
+                                    </fieldset>
+                                    <fieldset disabled title="Coming soon">
+                                        <legend>Additional information</legend>
+                                        <label><input type="checkbox" id="showMetadataStatus"> Show metadata status</label>
+                                        <label><input type="checkbox" id="showProvenance"> Show provenance</label>
+                                    </fieldset>
+                                </div>
+                                {% endif %}
                             
                          </div>
                             <!-- 
@@ -225,14 +361,38 @@
                                   {% if unique_tab %}
                             <div class="unique-tab-inner">
                                 {% endif %}
-
                                 {% if description_metadata|get:tab_name %}
                                 <div class="tab-description">
                                     {{ description_metadata|get:tab_name }}
                                 </div>
                                 {% endif %}
+                                {% if property_levels %}
+                                <!-- Active metadata levels (filled by curation_settings.js) -->
+                                <div class="level-info" hidden>
+                                    <div class="level-bar">
+                                        <span class="level-icon" tabindex="0"
+                                            data-tooltip="Metadata levels marked in green are shown here. The JSON file still contains all metadata.">
+                                            <i class="fa-solid fa-circle-info level-icon-info" aria-hidden="true"></i>
+                                        </span>
+                                        <span class="level-label">Active metadata levels are:</span>
+                                        <span class="level-pill" data-level="minimum"><i class="fa-solid fa-check" aria-hidden="true"></i><i class="fa-solid fa-xmark" aria-hidden="true"></i> Minimum</span>
+                                        <span class="level-pill" data-level="recommended"><i class="fa-solid fa-check" aria-hidden="true"></i><i class="fa-solid fa-xmark" aria-hidden="true"></i> Recommended</span>
+                                        <span class="level-pill" data-level="optional"><i class="fa-solid fa-check" aria-hidden="true"></i><i class="fa-solid fa-xmark" aria-hidden="true"></i> Optional</span>
+                                        <button type="button" class="level-settings-btn"
+                                                data-tooltip="Open ⚙ Curation settings to choose which levels are shown.">All settings</button>
+                                        <button type="button" class="level-collapse" aria-label="Collapse">
+                                            <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+                                        </button>
+                                    </div>
+                                    <button type="button" class="level-chip" data-tooltip="Click to expand.">
+                                        <i class="fa-solid fa-circle-info level-icon-info" aria-hidden="true"></i>
+                                        Active: <span class="level-chip-text"></span>
+                                        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                {% endif %}
                                     {% for key, value in metadata_dict.items %}
-                                    <div class="form-group ">
+                                <div class="form-group " data-property="{{ key }}">
                                         {% if schema_type == "connoss" and type_metadata|get:key == "people_table" %}
                                         <div class="connoss-people-panel">
                                             <label>{{ connoss_field_markers|get:key }}{{ key|camel_to_spaces_lower }} / Contributors</label>
@@ -698,8 +858,8 @@
                                 <!-- </form> -->
 
                             </div>
-                           
 
+                        {% if property_levels %}{{ property_levels|json_script:"property-levels-data" }}{% endif %}
                     </form>
         </div> 
     </div><!-- main div -->
